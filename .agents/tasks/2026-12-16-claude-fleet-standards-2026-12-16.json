@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-16-claude-fleet-standards-2026-12-16",
+  "provider": "claude",
+  "status": "complete",
+  "branch": "agent/claude/2026-12-16-fleet-standards-2026-12-16",
+  "worktree": "../pulse-site-wt-2026-12-16-fleet-standards-2026-12-16",
+  "base_commit": "efcbff3",
+  "objective": "",
+  "owned_paths": [
+    "CONTEXT.md",
+    "README.md",
+    ".agents/handoffs",
+    "tools",
+    "tests",
+    ".agents/repository-policy.json"
+  ],
+  "started": "2026-12-16T12:50:36-05:00",
+  "handoff": ".agents/handoffs/2026-12-16-claude-fleet-standards-2026-12-16.md",
+  "landed": "2026-12-16T12:52:52-05:00"
+}
